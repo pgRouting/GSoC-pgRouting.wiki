@@ -1,3 +1,3 @@
 Welcome to the GSoC-pgRouting wiki!
 
-[[structure]]
+[[file-structure-for-a-function]]
